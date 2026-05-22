@@ -1,0 +1,25 @@
+{
+  "description": "Tiny CPU-friendly PATCHCODE configuration for examples and tests.",
+  "patch": {
+    "in_channels": 21,
+    "patch_size": 20,
+    "num_regions": 5
+  },
+  "tokenizer": {
+    "d_model": 64,
+    "n_layers": 2,
+    "n_heads": 4,
+    "latent_dim": 32,
+    "codebook_size": 128,
+    "spectral_bins": 11
+  },
+  "stage_b": {
+    "d_model": 64,
+    "n_layers": 2,
+    "n_heads": 4,
+    "mask_ratio": 0.4,
+    "lambda_p2p": 1.0,
+    "lambda_p2c": 1.5,
+    "lambda_c2p": 0.3
+  }
+}

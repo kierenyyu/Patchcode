@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "patchcode-oss"
+version = "0.1.0"
+description = "PATCHCODE: discrete latent predictive learning for EEG foundation models"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {file = "LICENSE"}
+authors = [
+  {name = "Kieren Yu"},
+]
+dependencies = [
+  "torch>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["patchcode_oss*"]
+
+[project.scripts]
+patchcode = "patchcode_oss.__main__:main"
